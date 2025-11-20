@@ -1,0 +1,17 @@
+Package: sparsenumeric
+Title: Sparse Numeric Vector Operations
+Version: 0.0.0.9000
+Authors@R: 
+    person("Mehal", "Agrawal", , "ma66784@utexas.edu", role = c("aut", "cre"))
+Description: Provides an S4 class for efficient storage and manipulation of 
+    sparse numeric vectors. Supports standard operations like addition, 
+    subtraction, multiplication, and statistical functions while maintaining 
+    sparse representation for memory efficiency.
+License: MIT + file LICENSE
+Encoding: UTF-8
+Roxygen: list(markdown = TRUE)
+RoxygenNote: 7.3.3
+Suggests: 
+    testthat (>= 3.0.0)
+Config/testthat/edition: 3
+Imports: methods
