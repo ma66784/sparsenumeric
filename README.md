@@ -5,6 +5,7 @@
 
 <!-- badges: start -->
 
+[![R-CMD-check](https://github.com/ma66784/sparsenumeric/actions/workflows/R-CMD-check.yaml/badge.svg)](https://github.com/ma66784/sparsenumeric/actions/workflows/R-CMD-check.yaml)
 <!-- badges: end -->
 
 The goal of sparsenumeric is to provide an efficient S4 class
